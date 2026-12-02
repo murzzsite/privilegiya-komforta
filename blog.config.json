@@ -1,0 +1,39 @@
+{
+  "siteName": "Привилегия Комфорта",
+  "siteUrl": "https://privilege-of-comfort.ru",
+  "lang": "ru",
+  "repo": "murzzsite/privilegiya-komforta",
+  "ref": "4RCQM87W26",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи об умном доме в Казани: что входит, как выбрать и с чего начать",
+  "homeTitle": "Полезные статьи об умном доме",
+  "author": {
+    "name": "Привилегия Комфорта",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Остались вопросы?",
+  "ctaText": "Оставьте номер: перезвоним и назовём ориентировочную стоимость под ваш дом.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#order",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html",
+    "/consent.html"
+  ],
+  "indexNowKey": "9424e028c8abfb6582917bf9236fa45a",
+  "previewSecret": "8c82eceed38347f2",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--mk-muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}

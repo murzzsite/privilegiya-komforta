@@ -277,6 +277,9 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/4RCQM87W26'
     if (!payload.name || !payload.phone || payload.phone.replace(/\D/g, '').length < 11) {
       btn.textContent = 'Укажите имя и телефон'; setTimeout(() => { btn.textContent = orig; }, 2500); return;
     }
+    if (!payload.consent) {
+      btn.textContent = 'Отметьте согласие на обработку данных'; setTimeout(() => { btn.textContent = orig; }, 2500); return;
+    }
     btn.disabled = true; btn.textContent = 'Отправляем...';
     try {
       const resp = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
