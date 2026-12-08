@@ -1,16 +1,14 @@
 {
   "site": "https://privilege-of-comfort.ru",
-  "updated": "2026-12-07",
-  "awaiting": [
+  "updated": "2026-12-08",
+  "awaiting": [],
+  "scheduled": [],
+  "published": [
     {
       "slug": "umnyj-dom-v-kazani-chto-vhodit",
-      "path": "articles/umnyj-dom-v-kazani-chto-vhodit.md",
       "title": "Умный дом в Казани: что входит в систему и с чего начать",
-      "description": "Что входит в умный дом под ключ в Казани, как работают свет, климат, охрана и подогрев, и с чего начать, если дом строится или уже с ремонтом.",
-      "reading_time": "10 мин чтения",
-      "preview_url": "https://privilege-of-comfort.ru/blog/preview/1f908e1e90de/umnyj-dom-v-kazani-chto-vhodit/"
+      "url": "https://privilege-of-comfort.ru/blog/umnyj-dom-v-kazani-chto-vhodit/",
+      "date": "2026-12-08"
     }
-  ],
-  "scheduled": [],
-  "published": []
+  ]
 }
