@@ -1,15 +1,15 @@
 {
   "site": "https://privilege-of-comfort.ru",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "umnyj-dom-v-gotovom-remonte",
       "title": "Умный дом в готовом ремонте: что реально сделать без переделки стен",
+      "url": "https://privilege-of-comfort.ru/blog/umnyj-dom-v-gotovom-remonte/",
       "date": "2026-12-15"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "umnyj-dom-v-kazani-chto-vhodit",
       "title": "Умный дом в Казани: что входит в систему и с чего начать",
