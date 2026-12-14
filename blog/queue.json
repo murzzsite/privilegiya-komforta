@@ -1,17 +1,14 @@
 {
   "site": "https://privilege-of-comfort.ru",
   "updated": "2026-12-14",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "umnyj-dom-v-gotovom-remonte",
-      "path": "articles/umnyj-dom-v-gotovom-remonte.md",
       "title": "Умный дом в готовом ремонте: что реально сделать без переделки стен",
-      "description": "Можно ли поставить умный дом в готовый ремонт без штробления: беспроводные решения, что автоматизировать первым и что спросить на выезде.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://privilege-of-comfort.ru/blog/preview/b07cd00616ef/umnyj-dom-v-gotovom-remonte/"
+      "date": "2026-12-15"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "umnyj-dom-v-kazani-chto-vhodit",
