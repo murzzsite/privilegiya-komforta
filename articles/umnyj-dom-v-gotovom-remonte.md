@@ -18,7 +18,7 @@ faq:
     a: "С телефона на iPhone и Android, с настенного планшета или компьютера на Mac и Windows."
   - q: "Где вы работаете?"
     a: "Основная зона: Казань и Республика Татарстан."
-status: draft
+status: approved
 notified: true
 ---
 
