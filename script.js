@@ -270,23 +270,46 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/4RCQM87W26'
   form?.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
+    if (btn.disabled) return;
     const orig = btn.textContent;
-    const payload = {};
-    new FormData(form).forEach((v, k) => { payload[k] = v; });
-    if (payload._gotcha) return;
-    if (!payload.name || !payload.phone || payload.phone.replace(/\D/g, '').length < 11) {
-      btn.textContent = 'Укажите имя и телефон'; setTimeout(() => { btn.textContent = orig; }, 2500); return;
+    const status = $('#orderStatus');
+    const backup = $('#orderBackup');
+    const setStatus = message => {
+      status.hidden = !message;
+      status.textContent = message;
+    };
+    const data = Object.fromEntries(new FormData(form));
+    if (data._gotcha) return;
+    if (!data.name.trim() || data.phone.replace(/\D/g, '').length < 11) {
+      setStatus('Укажите имя и телефон.');
+      form.elements[data.name.trim() ? 'phone' : 'name'].focus();
+      return;
     }
-    if (!payload.consent) {
-      btn.textContent = 'Отметьте согласие на обработку данных'; setTimeout(() => { btn.textContent = orig; }, 2500); return;
+    if (!data.consent) {
+      setStatus('Отметьте согласие на обработку данных.');
+      form.elements.consent.focus();
+      return;
     }
-    btn.disabled = true; btn.textContent = 'Отправляем...';
+    setStatus('');
+    backup.hidden = true;
+    btn.disabled = true;
+    btn.textContent = 'Отправляем…';
     try {
-      const resp = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      const resp = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
-      btn.textContent = 'Заявка отправлена, скоро перезвоним'; form.reset();
-      if (window.ym) { ym(114809147, 'reachGoal', 'lead'); ym(114809147, 'reachGoal', 'lead_submit'); }
-    } catch (err) { console.error(err); btn.textContent = 'Ошибка, попробуйте ещё раз'; }
-    finally { setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3500); }
+    } catch {
+      setStatus('Не удалось отправить заявку. Данные остались в форме. Попробуйте ещё раз или напишите нам.');
+      backup.hidden = false;
+      return;
+    } finally {
+      btn.textContent = orig;
+      btn.disabled = false;
+    }
+    form.reset();
+    setStatus('Заявка отправлена. Скоро перезвоним.');
+    if (window.ym) {
+      ym(114809147, 'reachGoal', 'lead');
+      ym(114809147, 'reachGoal', 'lead_submit');
+    }
   });
 })();

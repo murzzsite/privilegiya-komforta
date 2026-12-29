@@ -395,10 +395,13 @@ ym(114809147,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webv
         <option>Другое</option>
       </select>
     </label>
-    <label>Что хотите автоматизировать<textarea name="comment" rows="3" placeholder="Необязательно. Например: свет, полив, подогрев дорожек"></textarea></label>
+    <label>Что хотите автоматизировать<textarea name="comment" rows="3" aria-describedby="orderHint" placeholder="Необязательно. Например: свет, полив, подогрев дорожек"></textarea></label>
+    <p class="form__fine" id="orderHint">Если знаете площадь и сроки ремонта, укажите их. Так проще оценить, какие работы понадобятся.</p>
     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
     <label class="form__consent"><input type="checkbox" name="consent" required><span>Я согласен(на) на <a href="consent.html" target="_blank" rel="noopener">обработку персональных данных</a> и ознакомлен(а) с <a href="privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a></span></label>
     <button class="btn btn--block" type="submit" data-magnetic>Получить расчёт</button>
+    <p class="form__fine" id="orderStatus" role="status" hidden></p>
+    <a class="form__fine form__backup" id="orderBackup" href="https://t.me/the_privilege_of_comfort" target="_blank" rel="noopener noreferrer" hidden>Обсудить расчёт в Telegram</a>
     <p class="form__fine">Данные используются только для связи с вами по заявке.</p>
   </form>
 </section>
@@ -434,7 +437,7 @@ ym(114809147,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webv
 </footer>
 
 <script src="motion.js" defer></script>
-<script src="script.js" defer></script>
+<script src="script.js?v=20261229" defer></script>
 <script src="cookie.js" defer></script>
 </body>
 </html>
